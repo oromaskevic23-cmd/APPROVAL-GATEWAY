@@ -59,3 +59,7 @@ SQLite files are created with owner-only POSIX permissions; existing files with 
 An additional signed authorization decision binds the exact permit digest, current policy epoch and veto epoch. Trusted host supplies current state and independently pinned signing authorities. Legacy APIs remain; no production issuer, distributed atomicity or external execution is claimed.
 
 [Implementation](src/decision-bound.mjs) · [Tests](test/decision-bound.test.mjs) · [Scope and evidence](docs/COMPOSITION_V0_3.md).
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
